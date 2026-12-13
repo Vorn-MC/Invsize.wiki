@@ -1,0 +1,1 @@
+[Vorn-MC](https://github.com/Vorn-MC) · [Docs](https://vorn-mc.github.io/wikis/invsize/) · [MDX source](https://github.com/Vorn-MC/wikis/tree/main/wiki/content/invsize) · [Gist](https://gist.github.com/YoannDev90/be8be4899a88b13d320d4e57a14331d6)
